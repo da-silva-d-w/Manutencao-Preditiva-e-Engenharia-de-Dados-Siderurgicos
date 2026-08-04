@@ -1,0 +1,3 @@
+Desenvolvi uma prova de conceito de monitoramento preditivo para ativos siderúrgicos (Alto-Forno, Laminação, Galvanização e Logística). Utilizei dados sintéticos gerados em Python para estruturar um pipeline de limpeza de ruídos industriais e nulos via Pandas, seguido de modelagem Star Schema e análise de severidade térmica e mecânica via SQL. No Power BI, apliquei linhas de alerta dinâmicas via DAX baseadas em picos de estresse operacional, garantindo uma central de diagnóstico limpa para equipes de engenharia de manutenção. Projeto completo no meu GitHub (link nos comentários).
+
+https://github.com/da-silva-d-w/Manutencao-Preditiva-e-Engenharia-de-Dados-Siderurgicos
