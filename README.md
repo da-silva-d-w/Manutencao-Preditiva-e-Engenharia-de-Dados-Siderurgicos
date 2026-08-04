@@ -2,6 +2,7 @@
 
 Este projeto apresenta uma solução ponta a ponta de Engenharia de Dados e Business Intelligence aplicada ao monitoramento de ativos críticos em uma planta siderúrgica. O objetivo é transformar leituras brutas de sensores em uma central de diagnóstico para equipes de confiabilidade mecânica e tomada de decisão.
 
+![prints](print_dashboard3.png)
 ---
 
 ## 🛠️ Estrutura do Repositório
